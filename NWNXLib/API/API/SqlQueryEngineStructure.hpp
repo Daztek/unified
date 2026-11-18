@@ -30,6 +30,7 @@ struct SqlQueryEngineStructure : public SharedPtrEngineStructure<SqlQueryEngineS
 {
     SqlQueryEngineStructure();
     virtual ~SqlQueryEngineStructure() {}
+    uint64_t GetId() const override;
     bool IsEmpty() const override;
     void Clear() override;
     void Unlink() override { assert(!"not implemented"); }

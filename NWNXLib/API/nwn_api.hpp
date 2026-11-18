@@ -172,14 +172,20 @@ namespace Nui::JSON {
     //using EventQueue = std::queue<Event>;
 }
 
+struct CResGFF;
+struct CResStruct;
+
 template<typename T>
 struct SharedPtrEngineStructure
 {
     std::shared_ptr<T> m_shared;
+    virtual uint64_t GetId() const = 0;
     virtual ~SharedPtrEngineStructure() {}
     virtual bool IsEmpty() const = 0;
     virtual void Clear() = 0;
     virtual void Unlink() = 0;
+    virtual void SaveToGFF(CResGFF*, CResStruct*) {}
+    virtual void LoadFromGff(CResGFF*, CResStruct*) {}
 };
 
 template<typename T>
