@@ -1,11 +1,13 @@
 .idea/
 .vscode/
+.zed/
 Binaries/
 build-nwnx/
 build/
 
 cmake-build-*/
 .env
+.clangd
 
 # Visual Studio
 .vs/
@@ -14,4 +16,3 @@ CMakeSettings.json
 CMakePresets.json
 .cache/
 Build/
-
